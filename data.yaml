@@ -1,0 +1,23 @@
+# Dataset configuration for YOLO fire detection training
+# Expected folder layout (YOLO format):
+#
+# dataset/
+#   images/
+#     train/  *.jpg / *.png
+#     val/    *.jpg / *.png
+#   labels/
+#     train/  *.txt   (class x_center y_center width height  -- normalized 0-1)
+#     val/    *.txt
+#
+# A ready-made public dataset you can use: search Roboflow Universe for
+# "Fire Detection" (e.g. "fire-and-smoke-detection") and export in YOLOv8 format,
+# then point `path` below at the exported folder.
+
+path: dataset          # root dir (relative to this file, or use an absolute path)
+train: images/train
+val: images/val
+
+nc: 2                  # number of classes
+names:
+  0: fire
+  1: smoke
